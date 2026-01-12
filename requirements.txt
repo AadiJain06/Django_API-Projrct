@@ -1,0 +1,5 @@
+Django>=6.0.1
+djangorestframework>=3.16.1
+requests>=2.31.0
+python-dotenv>=1.0.0
+
